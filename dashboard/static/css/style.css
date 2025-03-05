@@ -1,0 +1,21 @@
+body{
+    background: rgb(230, 227, 227)
+}
+
+.my-card:hover{
+    transform: scale(1.1);
+    transition: 0.2 ease-in-out;
+}
+.text-align-center {
+    text-align: center;
+  }
+
+  #togglePassword {
+    float: right;
+    margin-left: -25px;
+    margin-top: -30px;
+    right: 10px;
+    position: relative;
+    z-index: 2;
+
+}

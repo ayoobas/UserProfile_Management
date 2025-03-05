@@ -1,0 +1,26 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Register {% endblock title %}
+{% load crispy_forms_tags %}
+{% block main-content %}
+<div class="container">
+<div class="row">
+<div class="col-md-6 offset-md-3 mt-2">
+<div class="border shadow bg-white p-3">
+<h3>Registration Page</h3>
+<hr>
+<form action="{% url 'register' %}" method = "POST">
+  {% csrf_token %}
+       {{form |crispy}}
+<input  class = "btn btn-primary" type="submit" value="Register">
+</form>
+
+</div>
+</div>
+</div>
+
+</div>
+
+{% endblock main-content %}
